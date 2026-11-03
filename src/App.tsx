@@ -60,9 +60,9 @@ const App: Component = () => {
           <h2 class="text-xl font-semibold mb-2">Featured Projects</h2>
           <div class="flex gap-4">
             <Project
-              href="https://calledmyshot.com"
+              href="https://github.com/quinnvaughn/called-my-shot"
               title="Called My Shot"
-              description="Called My Shot is a web app that allows users to create and share their own sports predictions, and see how they stack up against others."
+              description="Called My Shot was a web app that allows users to create and share their own sports predictions, and see how they stack up against others."
             />
             <Project
               href="https://github.com/quinnvaughn/urban-fabric-client"
@@ -70,9 +70,9 @@ const App: Component = () => {
               description="Urban Fabric gives anyone the tools to reimagine their city on a real map and publish proposals that communities, advocates, and planners can actually see. Not currently live."
             />
             <Project
-              href="https://la-kickball.fly.dev/"
+              href="https://github.com/quinnvaughn/la-kickball"
               title="Los Angeles Kickball"
-              description="Currently in progress work for my own kickball league I'm working on. Will have a dedicated domain that I already purchased. Fake seed data at the moment."
+              description="A web app I was working on for the kickball league I wanted to run, as the one I was playing in was incompetent."
             />
           </div>
         </div>
