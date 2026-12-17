@@ -60,6 +60,11 @@ const App: Component = () => {
           <h2 class="text-xl font-semibold mb-2">Featured Projects</h2>
           <div class="flex gap-4">
             <Project
+              href="https://jointussle.com"
+              title="Tussle"
+              description="Tussle is a social network where you can post about anything, plus build structured takes from a shared catalog of movies, music, sports, and more."
+            />
+            <Project
               href="https://github.com/quinnvaughn/called-my-shot"
               title="Called My Shot"
               description="Called My Shot was a web app that allows users to create and share their own sports predictions, and see how they stack up against others."
